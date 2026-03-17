@@ -1,0 +1,23 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Uploads (important - contains user files)
+backend/uploads/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node (frontend later)
+node_modules/
+
+# Logs
+*.log
+
+# IDE
+.vscode/

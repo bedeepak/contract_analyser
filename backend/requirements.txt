@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+pdfplumber
+python-docx
+sentence-transformers
+spacy
+pydantic
+sqlalchemy
+psycopg2-binary
+python-jose
+passlib
+bcrypt
+python-dotenv
+reportlab
